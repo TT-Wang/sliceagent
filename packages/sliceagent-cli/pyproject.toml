@@ -10,7 +10,7 @@ keywords = ["coding-agent", "cli", "llm", "agent", "mcp"]
 # CLI depends on the core runtime + carries the domain-specific deps (mcp tools).
 dependencies = [
     "sliceagent-core",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "mcp==2.3.0",
 ]
 

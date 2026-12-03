@@ -21,7 +21,7 @@ classifiers = [
 # (dependency changes are reviewed code changes, not ambient resolution). Guard: scripts/check_pinned_deps.py.
 dependencies = [
     "openai==3.35.1",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "mcp==2.3.0",   # official MCP SDK — connect external MCP servers as tools (Step 3.3)
 ]
 
